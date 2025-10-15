@@ -1,0 +1,39 @@
+.movie-detail-container {
+  display: flex;
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.movie-detail-poster {
+  width: 300px;
+  height: auto;
+  border-radius: 8px;
+}
+
+.movie-detail-info h1 {
+  font-size: 3rem;
+  margin-top: 0;
+}
+
+.tagline {
+  font-style: italic;
+  opacity: 0.8;
+}
+
+.stats {
+  margin: 1rem 0;
+  display: flex;
+  gap: 1rem;
+}
+
+.genres {
+  margin-bottom: 1rem;
+}
+
+.genre-tag {
+  background-color: var(--highlight-color);
+  padding: 0.3rem 0.6rem;
+  border-radius: 12px;
+  margin-right: 0.5rem;
+  font-size: 0.9rem;
+}

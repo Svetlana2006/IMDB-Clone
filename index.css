@@ -1,0 +1,24 @@
+:root {
+  --primary-color: #0d1b2a;
+  --secondary-color: #1b263b;
+  --font-color: #e0e1dd;
+  --highlight-color: #415a77;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+  background-color: var(--primary-color);
+  color: var(--font-color);
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
